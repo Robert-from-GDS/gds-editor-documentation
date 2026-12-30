@@ -1,4 +1,4 @@
-var navBar;
+var GDS_DOCS_navBar;
 var contentContainer;
 var lastPageViewed=null;// stores an id of the last page looked at
 var next=null;//holds link to next itemID
@@ -9,10 +9,10 @@ var previousButton=null;
 var dropDownsActive=false;
 var container=null;
 var galleryViewer=document.createElement("div");
-var navOpener=null;
-var navCloser=null;
+var GDS_DOCS_navOpener=null;
+var GDS_DOCS_navCloser=null;
 var smallScreen=false;
-
+var navOpenerIcon="";
 /*Flattening-----------------------------------------------------------------||*/
 function flattenDocsStructure(){
 	flatList.length=0;
@@ -47,9 +47,9 @@ function flattenCategoryItems(category){
 
 //----------------------------------BUILD PAGE---------------||
 function buildNavBar(){
-	navBar=document.createElement("div");
-	navBar.id="gdse_docs_navBar";
-	navBar.addEventListener("click", function(e){receiveNaveBarClick(e);});
+	GDS_DOCS_navBar=document.createElement("div");
+	GDS_DOCS_navBar.id="gdse_docs_navBar";
+	GDS_DOCS_navBar.addEventListener("click", function(e){receiveNaveBarClick(e);});
 	//loop through nave bar and build according to page type
 	for(let i=0; i < GDS_DOCS_contents.structure.length; i++){
 		var item=GDS_DOCS_contents.structure[i];
@@ -61,29 +61,29 @@ function buildNavBar(){
 		else if(item.type==="category"){
 			html=buildCategoryLi(item);
 		}
-		if (html) navBar.append(html);
+		if (html) GDS_DOCS_navBar.append(html);
 	}
 	buildNavOpener();
 	buildNavHider();
-	return navBar;
+	return GDS_DOCS_navBar;
 }
 
 
 
 
 function buildNavOpener(){
-	navOpener=document.createElement("div");
-	navOpener.id="navOpener";
-	navOpener.onclick=function(){openNavBar();}
-	navOpenerIcon=new Image();
+	GDS_DOCS_navOpener=document.createElement("div");
+	GDS_DOCS_navOpener.id="navOpener";
+	GDS_DOCS_navOpener.onclick=function(){openNavBar();}
+	GDS_DOCS_navOpenerIcon=new Image();
 	navOpenerIcon.src="https://gamedeveloperstudiogeneralresources.b-cdn.net/images/side_bar_icons/assets_dark.png";
-	navOpener.append(navOpenerIcon);
+	GDS_DOCS_navOpener.append(navOpenerIcon);
 }
 
 
 function buildNavHider(){
-	navCloser=document.createElement("button");
-	navCloser.onclick=function(){closeNavBar();};
+	GDS_DOCS_navCloser=document.createElement("button");
+	GDS_DOCS_navCloser.onclick=function(){closeNavBar();};
 }
 
 
@@ -185,12 +185,12 @@ function setForMobile(){
 	smallScreen=true;
 	closeNavBar();
 	contentContainer.style.width="95%";
-	navBar.style.width="95%";
-	navBar.style.position="fixed";
-	navBar.style.zIndex=499;
-	navBar.style.top="150px";
-	navBar.style.left="0px";
-	navBar.style.display="block";
+	GDS_DOCS_navBar.style.width="95%";
+	GDS_DOCS_navBar.style.position="fixed";
+	GDS_DOCS_navBar.style.zIndex=499;
+	GDS_DOCS_navBar.style.top="150px";
+	GDS_DOCS_navBar.style.left="0px";
+	GDS_DOCS_navBar.style.display="block";
 }
 
 
@@ -198,10 +198,10 @@ function setForMobile(){
 function setForDeskTop(){
 	smallScreen=false;
 	contentContainer.style.width="95%";
-	navBar.style.width="95%";
-	navBar.style.position="relative";
-	navBar.style.zIndex=499;
-	navBar.style.display="inline-block";
+	GDS_DOCS_navBar.style.width="95%";
+	GDS_DOCS_navBar.style.position="relative";
+	GDS_DOCS_navBar.style.zIndex=499;
+	GDS_DOCS_navBar.style.display="inline-block";
 	openNavBar();
 }
 
@@ -229,13 +229,13 @@ function closeImgLink(){
 
 
 function closeNavBar(){
-	navBar.remove();
-	container.append(navOpener);
+	GDS_DOCS_navBar.remove();
+	container.append(GDS_DOCS_navOpener);
 }
 
 function openNavBar(){
-	navOpener.remove();
-	container.prepend(navBar);
+	GDS_DOCS_navOpener.remove();
+	container.prepend(GDS_DOCS_navBar);
 }
 
 
@@ -362,7 +362,7 @@ function setPagination(id){
 
 
 function setNavBarHighlight(id) {
-  const children = navBar.querySelectorAll('.selectable');
+  const children = GDS_DOCS_navBar.querySelectorAll('.selectable');
 	for (let i = 0; i < children.length; i++) {
     if (children[i].dataset.code === id) {
       children[i].style.backgroundColor = "#79e1e1";
