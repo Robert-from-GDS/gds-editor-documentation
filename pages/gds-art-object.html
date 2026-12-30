@@ -1,4 +1,73 @@
-<h1>GDS art objects</h1>
-<div class="warning">
-  ⚠️ This section is a stub and awaiting completion. Apologies for the inconvenience. I'm slowly but steadily starting to write out the documents
-</div>
+<h1>Art Objects</h1>
+<p>Art Objects are the heart of GDS Editor. An art object is a piece of game art: a game asset, an image, a photo, a sprite, an icon. Most of the time they are imported, either from your own files or from the GDS libraries and the asset store, and then edited, combined and exported inside your scenes.</p>
+<div class="space"></div>
+
+<p class="subTitle">🖼️ SVG and Raster Art Objects</p>
+<p>Every art object is one of two kinds. GDS Editor decides which one when you import the image.</p>
+<table style="width:70%">
+<tr><td><b>SVG Art Object</b></td><td>Made from <code>svg</code> files. Vector art that stays sharp at any size and can be recoloured, re-stroked and switched on and off part by part.</td></tr>
+<tr><td><b>Raster Art Object</b></td><td>Made from <code>png</code>, <code>jpeg</code>, <code>avif</code> and <code>webp</code> images. Pixel based, ideal for paintings, photos and finished game sprites.</td></tr>
+</table>
+<p>The tools and options available to you are filtered by kind, so you only ever see what works on the art object you have selected. Selection outlines are colour coded too, so you can tell at a glance whether an art object is SVG or raster.</p>
+<div class="tip">💡 Not sure which kind you have? Select it and look at the options available. SVG only options such as colour swapping will only appear for SVG art objects.</div>
+<div class="space"></div>
+
+<p class="subTitle">📥 Importing Art Objects</p>
+<p>There are several ways to bring art into your scene:</p>
+<ul>
+<li><b>Local upload</b> - click the import icon in the Add panel at the bottom centre of the screen, or press <span class="hotkey">I</span>, then pick a file from your disk. Supported files are <code>png</code>, <code>svg</code>, <code>jpeg</code>, <code>avif</code>, <code>webp</code> and <code>gds</code> save files.</li>
+<li><b>Copy and paste</b> - copy an image or an SVG and paste it into an open scene. Your browser may ask for permission to access the clipboard the first time.</li>
+<li><b>Drag and drop</b> - drag files from a folder on your computer straight onto the scene.</li>
+<li><b>GDS Libraries</b> - import assets from the GDS Essentials and Template libraries.</li>
+<li><b>Asset Store purchases</b> - supporters and customers can import anything they have bought from the GDS Asset Store.</li>
+</ul>
+<p>See <small class="docLink" onclick="docLink('adding-components-to-the-scene')">Adding Components to the Scene</small> for more on the Add panel.</p>
+<div class="space"></div>
+
+<p class="subTitle">🎨 Editing and Modifying</p>
+<p>Art objects have a lot of editing power, and the best part is that most of it is non destructive. Your original image is always kept as the foundation, and your changes are applied as layers on top.</p>
+<ul>
+<li><b>Perspective Warp</b> - a mesh deform layer for bending and warping the art.</li>
+<li><b>Filter Effects</b> - a filter layer for colour balancing and filter effects.</li>
+<li><b>Light Levels</b> - balance the lights, mids and darks of the image.</li>
+<li><b>Transform</b> - move, scale, rotate, skew and flip.</li>
+<li><b>Opacity and Composite</b> - control transparency and how the art blends with what is behind it.</li>
+<li><b>Effects</b> - add effects to your art object.</li>
+</ul>
+<p><b>SVG only options</b></p>
+<ul>
+<li>Colour scan and swap</li>
+<li>Adjustable stroke thickness (stroke weight balancing)</li>
+<li>Colour functions</li>
+<li>Colour group targets</li>
+<li>Switchable features, which turn parts of the image on and off</li>
+</ul>
+<div class="tip">💡 SVG art objects get their own in depth page covering colours, strokes and switchable features. See <small class="docLink" onclick="docLink('svg-art-objects')">SVG Art Objects</small>.</div>
+<div class="space"></div>
+
+<p class="subTitle">🧰 Shared GDS Functions</p>
+<p>Art objects also work with the functions every GDS component shares:</p>
+<ul>
+<li>Grouping</li>
+<li>Slicing</li>
+<li>Erasing</li>
+<li>Cloning</li>
+<li>Animation scenes, plus auto animations and destruction animations</li>
+</ul>
+<div class="space"></div>
+
+<p class="subTitle">🔄 When SVG Becomes Raster</p>
+<p>SVG art objects are vector, but some tools work on pixels. When you use one of these tools on an SVG art object, GDS Editor converts it into a raster art object so the change can be made.</p>
+<ul>
+<li><b>Scalpel and Erase tools</b> - manually slicing or erasing parts of an SVG converts it to raster.</li>
+<li><b>Textureize</b> - turns an SVG art object into a raster on purpose.</li>
+</ul>
+<div class="tip">💡 Conversion to raster loses the SVG only options such as colour swapping and switchable features. If you still need them, clone your SVG first and edit the clone. You can use <b>Undo</b> straight after a conversion.</div>
+<div class="space"></div>
+
+<p class="subTitle">📤 Exporting</p>
+<p>Art objects can be exported as:</p>
+<ul>
+<li><code>png</code> - an image of your finished art object, including its levels, warp and filters.</li>
+<li><code>gds</code> - a GDS save file that keeps the art object fully editable. You can import it again later with <span class="hotkey">I</span>.</li>
+</ul>

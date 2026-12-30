@@ -1,0 +1,69 @@
+<h1>The Grid</h1>
+
+<p>The grid is a repeating pattern of lines across your scene. It helps you line up components, build tilesets and GUI layouts at consistent sizes, and keep spacing even. The grid is a visual aid only, so it never appears in your finished artwork.</p>
+
+<p>The grid covers the whole area you can see, no matter how far you pan or zoom. Grid lines always start from the scene origin, so they line up the same way every time. When you zoom out a long way, the grid shows fewer lines so it stays easy to read.</p>
+
+<p class="subTitle">👁️ Turning the Grid On and Off</p>
+<p>You can show or hide the grid in two ways:</p>
+<ul>
+  <li>Press the hotkey <span class="hotkey">#</span> to toggle the grid on and off.</li>
+  <li>Use the <b>on / off</b> switch at the top of the Grid Settings dialog.</li>
+</ul>
+
+<p class="subTitle">⚙️ Grid Settings</p>
+<p>Open the <b>Grid Settings</b> dialog from the top tool panel, at the top right of the application window.</p>
+<img src="https://gds-editor.b-cdn.net/docs/image/grid_settings_dialog.png" alt="The Grid Settings Dialog"/>
+
+<table style="width:60%; display:block;">
+  <tr>
+    <td><b>Setting</b></td>
+    <td><b>Description</b></td>
+  </tr>
+  <tr>
+    <td>On / Off</td>
+    <td>Show or hide the grid on the current scene.</td>
+  </tr>
+  <tr>
+    <td>Grid Width</td>
+    <td>The horizontal distance between vertical grid lines, in pixels.</td>
+  </tr>
+  <tr>
+    <td>Grid Height</td>
+    <td>The vertical distance between horizontal grid lines, in pixels. Set a different value from the width for a non-square grid.</td>
+  </tr>
+  <tr>
+    <td>Grid origin x-axis</td>
+    <td>Shifts the grid left or right, so the lines can start from a different point.</td>
+  </tr>
+  <tr>
+    <td>Grid origin y-axis</td>
+    <td>Shifts the grid up or down.</td>
+  </tr>
+  <tr>
+    <td>Grid line color</td>
+    <td>Click the color dot to choose the color of the grid lines.</td>
+  </tr>
+  <tr>
+    <td>Grid line opacity</td>
+    <td>Use the slider to make the grid more or less visible.</td>
+  </tr>
+</table>
+
+<div class="tip">
+  💡 <b>Tip:</b> Working on a colored or busy scene? Change the grid line color and lower the opacity so the grid is visible without distracting you from your artwork.
+</div>
+
+<div class="tip">
+  💡 <b>Tip game devs:</b> Set the grid width and height to your tile size, such as 32, 64 or 128, and your components will line up exactly with your tileset.
+</div>
+
+<p class="subTitle">🧲 Snapping to the Grid</p>
+<p>Snapping is not part of the Grid Settings dialog. It is controlled from the <b>Snapping</b> dialog, which you also open from the top tool panel at the top right of the application window. There you can choose whether components snap to the grid as you move them.</p>
+<p>The grid can be shown without snapping, or snapping can be on while the grid is hidden. They are separate settings.</p>
+
+<p class="subTitle">💾 The Grid and Scenes</p>
+<p>Each scene has its own grid. The grid is saved with the scene, including its size, origin, color and opacity. When you switch scenes, the grid changes to the one saved with that scene.</p>
+
+<p class="subTitle">📏 Related Features</p>
+<p>For single reference lines placed exactly where you need them, see <small title="open documents page guidelines" class="docLink" onclick="docLink('guidelines')">Guidelines</small>. Guidelines and the grid can be used together.</p>

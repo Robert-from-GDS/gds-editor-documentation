@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+			<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+				<meta http-equiv="x-dns-prefetch-control" content="off">
+					<meta name="viewport" content="width=device-width">
+						<title>Frame Animation Assistant: User Guide</title>
+					</head>
+					<body>
+						<h1 id="frame-animation-assistant">Frame Animation Assistant</h1>
+						<p>GDS Editor user guide</p>
+						<h2 id="overview">Overview#</h2>
+						<p>The Frame Animation Assistant turns a scene into a frame-by-frame animation. Each frame is a set of components. Only one frame is visible while you work, and playback steps through the frames at the frame rate you choose. You can draw, place, import and clone components on the scene as you normally would, and the assistant keeps track of which frame each one belongs to.</p>
+						<p>You can use it for sprite animations, animated GUI elements, effects and anything else that is built from a sequence of images. When you are done you can export the animation as a numbered PNG sequence.</p>
+						<h2 id="quick-start">Quick start</h2>
+						<ul>
+							<li>
+								 Build or open a scene.</p>
+							</li>
+							<li>
+								 Turn on <strong>Animation Assistant</strong> in the scene options. 
+							</li>
+							<li>
+								 Everything already on the scene becomes <strong>Frame 1</strong> and the frame animation mode interface opens on the left side of the screen. 
+							</li>
+							<li>
+								 Click <strong>New Frame</strong>. The scene goes blank so you can draw or place the next frame. 
+							</li>
+							<li>
+								 Repeat for as many frames as you need. Click any frame in the frame bar to jump to it. 
+							</li>
+							<li>
+								 Press <strong>Play</strong> to preview. Set the speed with the FPS control. 
+							</li>
+							<li>
+								 Press <strong>Export</strong> to save the frames as a zip of PNG images. 
+							</li>
+						</ul>
+						<h2 id="key-ideas">Key terms</h2>
+						<p>
+							<strong>Frame.</strong> A frame is a set of components that are shown together. Frames are kept in order. Frame 1 plays first.</p>
+						<p>
+							<strong>Current frame.</strong> The frame you are working on. Its components are visible and editable. Components in other frames are hidden.</p>
+						<p>
+							<strong>Frame bar.</strong> The bar at the bottom of the screen. It shows a thumbnail for every frame, and holds the play, pause, FPS, export, new frame and onion skin controls.</p>
+						<p>
+							<strong>Persistent component.</strong> A component that appears on every frame, such as a background or an overlay. It belongs to no single frame. persistent components are one single components and edits on them will affect every frame. Persistent components can persist on top of all components or underneath all components. </p>
+						<p>
+							<strong>Onion skin.</strong> A faded ghost image of neighbouring frames, shown behind the current frame so you can line up movement between frames.</p>
+						
+						<h2 id="starting-animation-mode">Starting animation mode</h2>
+						<p>There are two ways to start.</p>
+						<h3 id="option-1-turn-on-the-animation-assistant">Option 1: Turn on the Animation Assistant</h3>
+						<p>Switch on <strong>Animation Assistant</strong> in the scene options.</p>
+						<ul>
+							<li>
+								 If the scene has no animation yet, all components on the scene become Frame 1. 
+							</li>
+							<li>
+								 If the scene already has an animation (for example you saved it earlier), your frames are restored and you return to the frame you were last on. 
+							</li>
+							<li>
+								 The frame bar opens at the left of the screen. 
+							</li>
+						</ul>
+						<h3 id="option-2-send-selected-components-to-frames">Option 2: Send selected components to frames</h3>
+						<p>Select several components, then choose <strong>Send to animation frames</strong>. Each selected component becomes its own frame. This is the fastest way to turn a set of separate images, such as an exported sprite sheet or a folder of numbered files, into an animation.</p>
+						<p>The frame order is set by one of two options:</p>
+						<ul>
+							<li>
+								<p>
+									<strong>Order by name.</strong> Components are sorted alphabetically with numbers compared as numbers, so <code>run_2</code> comes before <code>run_10</code>. Names such as <code>my_char_run_001</code>, <code>my_char_run_002</code> and <code>my_char_run_003</code> come out in the right order.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Order by z.</strong> Components are ordered by their stacking order, lowest first.</p>
+							</li>
+						</ul>
+						<p>Any frames that were already in the scene are replaced.</p>
+						<h2 id="the-frame-bar">The frame bar</h2>
+						<p>The frame bar shows one thumbnail per frame in playing order. The frame you are working on has a coloured border, and its action buttons appear on it.</p>
+						<p>Thumbnails are refreshed when you leave a frame, so the thumbnail of the frame you are currently editing may lag behind your latest changes until you switch away.</p>
+						<h2 id="working-with-frames">Working with frames</h2>
+						<h3 id="select-a-frame">Select a frame</h3>
+						<p>Click its thumbnail in the frame bar. The previous frame is saved, any selection is cleared, and the new frame&#39;s components appear.</p>
+						<p>The <strong>Next frame</strong> and <strong>Previous frame</strong> buttons step through the frames and wrap around at the ends.</p>
+						<h3 id="add-a-new-frame">Add a new frame</h3>
+						<p>Click <strong>New Frame</strong>. A blank frame is inserted directly after the current frame and becomes the current frame. Everything you draw, place or import from now on belongs to it.</p>
+						<h3 id="clone-a-frame">Clone a frame</h3>
+						<p>Click <strong>Clone Frame</strong> to make a copy of the current frame. The copy is inserted directly after the current frame, becomes the current frame, and contains an exact duplicate of every component in the original, stacked in the same order. Use this when each frame is a small change from the last one: move the arm a little, nudge the wheel, and so on.</p>
+						<h3 id="reorder-frames">Reorder frames</h3>
+						<p>Use <strong>Move Up</strong> and <strong>Move Down</strong> on the frame&#39;s buttons to shift it one place earlier or later in the animation. If the frame is already first or last you will see a message telling you so. Moving a frame changes only the playing order. It does not change anything on the scene.</p>
+						<h3 id="delete-a-frame">Delete a frame</h3>
+						<p>Click <strong>Delete Frame</strong>. The frame and every component in it are deleted, and the next frame becomes the current one. Persistent components are never removed by deleting a frame.</p>
+						<p>An animation always keeps at least one frame. If you delete the only frame, its components are removed and the frame stays, empty.</p>
+						<p>Deleting a frame can be undone as far as getting its components back, but the frame itself is not restored. Restored components will land in whichever frame you are on at the time. Be careful when deleting frames you want to keep.</p>
+						<h3 id="flatten-a-frame">Flatten a frame</h3>
+						<p>If a frame has a lot of components, <strong>Flatten Frame</strong> merges them all into a single raster image. This is useful for keeping a complex frame light, and for locking a frame in place. Components you have hidden are left out of the image. The original components are deleted and replaced by the flattened image, and it takes two undo steps to reverse. Flattening works on the current frame only.</p>
+						<h2 id="working-with-components-across-frames">Working with components across frames</h2>
+						<h3 id="adding-components">Adding components</h3>
+						<p>While animation mode is on, any component you create, paste, import or drag in is added to the current frame. This includes components that were saved with a different frame in an older file: they are adopted by the frame you are on.</p>
+						<p>Cloning or duplicating a component that is already in a frame keeps the copy in that same frame.</p>
+						<h3 id="hiding-components">Hiding components</h3>
+						<p>You can still hide a component yourself with its visibility toggle. A component you have hidden stays hidden when its frame is shown, and is left out of thumbnails, onion skins and flattened images. Components in other frames are hidden automatically and come back when you visit their frame. That does not change your own visibility setting.</p>
+						<h3 id="clone-a-component-to-other-frames">Clone a component to other frames</h3>
+						<p>Right-click a component (or a selection) and choose <strong>Clone to frames</strong>. Pick where the copies should go:</p>
+						<table>
+							<thead>
+								<tr>
+									<th>Option</th>
+									<th>Where the copies go</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>All frames</td>
+									<td>Every other frame in the animation</td>
+								</tr>
+								<tr>
+									<td>All above</td>
+									<td>Every frame after the current one</td>
+								</tr>
+								<tr>
+									<td>One above</td>
+									<td>The next frame only</td>
+								</tr>
+								<tr>
+									<td>One below</td>
+									<td>The previous frame only</td>
+								</tr>
+								<tr>
+									<td>All below</td>
+									<td>Every frame before the current one</td>
+								</tr>
+							</tbody>
+						</table>
+						<p>&quot;Above&quot; means later in the animation, and &quot;below&quot; means earlier. The original stays where it is. Copies keep the same stacking order as the originals. If there are no frames in the chosen direction you will see a message saying so.</p>
+						<p>This is useful for adding something that stays the same across part of an animation, such as a character&#39;s body while only the arm changes.</p>
+						<h3 id="persistent-components">Persistent components</h3>
+						<p>A persistent component appears on every frame. Use it for backgrounds, borders, a fixed ground line or a UI overlay.</p>
+						<p>Right-click a component and choose <strong>Make persistent</strong>, then pick a position:</p>
+						<ul>
+							<li>
+								<p>
+									<strong>Bottom.</strong> The component sits behind the frame&#39;s components. This is the default and is right for backgrounds.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Top.</strong> The component sits in front of the frame&#39;s components, for overlays.</p>
+							</li>
+						</ul>
+						<p>A persistent component is always kept in its position, even as you add new components, and it is listed in the scene palette for every frame. It is not included in thumbnails, onion skins or flattened frames. It does appear in every exported image.</p>
+						<p>To make a persistent component belong to a single frame again, turn persistence off. It then joins the frame you are currently on.</p>
+						<h2 id="onion-skin">Onion skin</h2>
+						<p>Onion skins show faded ghost images of nearby frames behind the current frame, so you can see where things were and are going.</p>
+						<ul>
+							<li>
+								<p>Set how many previous frames and how many following frames to show in the frame bar controls. Setting a value to 0 turns that direction off.</p>
+							</li>
+							<li>
+								<p>On the first frame of a looping animation, the last frame is shown beneath it, so the loop point lines up.</p>
+							</li>
+							<li>
+								<p>Onion skins are drawn behind your work and cannot be selected or edited.</p>
+							</li>
+							<li>
+								<p>Onion skins are hidden while the animation is playing and return when you stop.</p>
+							</li>
+							<li>
+								<p>Edits to the current frame appear in the onion skin of its neighbours once you move to another frame.</p>
+							</li>
+						</ul>
+						<h2 id="playback">Playback</h2>
+						<h3 id="play-and-stop">Play and stop</h3>
+						<p>Press <strong>Play</strong> to run the animation from the current frame. Press <strong>Pause</strong> to stop on the current frame. Playback starts by saving the frame you were editing, and your selection is cleared.</p>
+						<p>An animation needs at least two frames to play.</p>
+						<h3 id="frame-rate">Frame rate</h3>
+						<p>Set the speed with the <strong>FPS</strong> control. The value is kept between 1 and 60 frames per second. New animations start at 12 FPS, and the speed is saved with the scene.</p>
+						<h3 id="playback-type">Playback type</h3>
+						<p>Choose how the animation behaves when it reaches the end:</p>
+						<ul>
+							<li>
+								<p>
+									<strong>Loop.</strong> Starts again from the first frame.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Once.</strong> Plays to the last frame and stops.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Ping pong.</strong> Plays forwards, then backwards, then forwards again.</p>
+							</li>
+						</ul>
+						<p>Playback only shows and hides frames. It does not change your scene.</p>
+						<h2 id="export">Export</h2>
+						<p>Press <strong>Export</strong> to save the animation as a zip file of PNG images, one per frame.</p>
+						<ul>
+							<li>
+								<p>The images cover the scene area and are exported at full size.</p>
+							</li>
+							<li>
+								<p>Files are named after the scene with a padded number, for example <code>my_scene_001.png</code>, <code>my_scene_002.png</code>, and so on, so they sort correctly in a file browser and import cleanly into game engines.</p>
+							</li>
+							<li>
+								<p>Persistent components appear in every image. Onion skins and selection handles do not.</p>
+							</li>
+							<li>
+								<p>Exporting steps through every frame, so a long animation takes a moment. A progress message shows which frame is being exported, and the editor returns to the frame you were on when it finishes.</p>
+							</li>
+							<li>
+								<p>The zip is downloaded when it is ready.</p>
+							</li>
+						</ul>
+						<p>Playback and export cannot run at the same time.</p>
+						<h2 id="leaving-animation-mode">Leaving animation mode</h2>
+						<p>Turn off the <strong>Animation Assistant</strong> when you finish. The editor returns your scene to normal editing.</p>
+						<ul>
+							<li>
+								<p>Every component becomes visible again, as your own visibility settings allow.</p>
+							</li>
+							<li>
+								<p>Frames that contain two or more components are wrapped into a group named after the frame. Frames with a single component are left as they are.</p>
+							</li>
+							<li>
+								<p>Persistent components are left loose on the scene.</p>
+							</li>
+							<li>
+								<p>Your frame order, frame rate, playback type and onion skin settings are remembered.</p>
+							</li>
+						</ul>
+						<p>When you turn the assistant on again, each group or component goes back into its frame. You can edit the groups in normal mode, but if you move components between groups, or delete them, the animation will reflect that the next time you open it.</p>
+						<h2 id="saving-and-loading">Saving and loading</h2>
+						<p>Your animation is saved with the scene. When you open a scene that was saved in animation mode, the frames, their order, playback settings and persistent components are all restored, and the assistant starts in the frame you left on.</p>
+						<p>Thumbnails and onion skins are not saved. They are rebuilt when the scene opens, so a large animation may take a short moment to fill in its thumbnails.</p>
+						<p>Animation information is stored with each component, so a component copied or imported from another scene is treated as new. It is added to the frame you are on and does not bring its old frame with it.</p>
+						<h2 id="tips-and-things-to-know">Tips and things to know</h2>
+						<ul>
+							<li>
+								<p>
+									<strong>Build in order.</strong> The clone frame tool is the quickest way to animate. Clone, make a small change, clone again.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Use persistent for backgrounds.</strong> A background made persistent never has to be copied to each frame.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Name your files.</strong> When you send components to frames by name, a consistent numbering such as <code>walk_01</code>, <code>walk_02</code> gives the correct order.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Frames are not layers.</strong> Frames are visible one at a time. If you want several things on screen together in one frame, put them in the same frame, or make them persistent.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Group and frame edits.</strong> Only the components in the current frame are shown, so select-all and drag selection act on the frame you are viewing.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Check before deleting.</strong> Deleting a frame removes its components. Undo gets the components back, but the frame itself is gone.</p>
+							</li>
+							<li>
+								<p>
+									<strong>Hidden by you versus hidden by the frame.</strong> Hide components yourself if you want them left out of thumbnails and exports. Frames hide and show the others for you.</p>
+							</li>
+						</ul>
+					</body>
+				</html>

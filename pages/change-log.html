@@ -9,26 +9,86 @@ Improved ⚡ (faster) or 🚀 (boosted)
 Added ➕ or 🆕
 
 New ✨ or 🪄
-
+<li>🛠️ fixed:</li>
+<li>⚡ Improved: Node tool imp</li>
+<li>➕ Added:</li>
 Removed ➖ or 🗑️
 -->
 
 
 
+<p class="subTitle">October 15th 2026 <small>1.6.<i>59</i></small></p>
+<ul>
+	<li>➕ Added: Major new feature: Frame animation mode. You can now build scene animations using frame mode. turn on animation mode in scene settings or send components to frames. COmplete with onions skins, playback, permentant components backgrounds on all frames and keyframe export.</li>
+	<li>➕ Added: guidlines: drag a guideling anywhere onto the scene and use as a snapping line or a visual clue for your composition</li>
+	<li>➕ Added: Snapping options. Snapping can now be set on grids, guidlines and components independently via snapping options</li>
+	<li>⚡ Improved: Brush weight and rope stabilizer have been moved to brush options on the brush tool, not the brush presets.</li>
+	<li>➕ Added: Hover over info to components, now when your mouse moves over a component, component name and type is displayed in the bottom left</li>
+	<li>⚡ Improved: Tidied up the export dialog. A cleaner easier to read batch export for your project.</li>
+	<li>⚡ Improved: Auto generated animations can now set frames count for export as well as sample rate.</li>
+	<li>🛠️ fixed: Fixed the fill opacity for the tileset generator</li>
+	<li>➕ Added:Aplha opacity to the main color picker window. Depending on the target component or feature you are targeting you can also select the opacity via the picker</li>
+	<li>➕ Added:Aplha opacity to the gradient tool now gradients can fade to nothing</li>
+	<li>⚡ Improved: Major improvement of the gradient tool. Previous tool was limited and slow, now gradients can be completly edited and developed in the standard way you would expect</li>
+	<li>➕ Added:New feedback system on the bottom right of screen naming component and delivering messages for workflow.</li>
+	<li>➕ Added:Major new feature, path effects. Add effects to paths including highlights, inner glows and map deform.</li>
+	<li>➕ Added:Major new feature Atlas packing tool in the scene settings and tools and in the grid align. Usingthe atlas packer from scene settings will resize a scene but using it from the align tool will pack selected components to the top left of the selection.</li>
+	<li>🛠️ Fixed: Fixed the JSON slice data when exporting a texture atlas, JSON is now inline with expected standards used by, Phaser, pixie and Cocos, UFor Unity  there is an inverseY value in the data.</li>
+	<li>➕ Added:Major new feature and component types: Group. you can now bind and bound components into a single draggable and selectable object.</li>
+	<li>➕ Added:New edge for tilesets and panels.</li>
+	<li>➕ Added: Added Brand new reflection effect for Gui components and path components</li>
+	<li>➕ Added: Added tne effects selection for path components. You can now add inside blur, inside highlights/lowlights/ reflections and drop arches to all path component types.</li>
+	<li>⚡ Improved: All components can be copied to your system clipboard using <span class="hotkey">Alt+C</span>. Components are copied as PNG images. when multiple components are selected the selection area is copied</li>
+	<li>⚡ Improved: Tool nodes for the node tool should change on zoom</li>
+	<li>⚡ Improved: Scene preview image. Now when you hover over the scene tabs you can previzualize the scene contents helping you locate scenes and content.</li>
+	<li>⚡ Improved: Scalpel tool, when using scalpel tool operations on path components the tool performs a path boolean instead of a raster boolean.</li>
+	<li>🛠️ fixed: center glow fixed. Removed artifacts from center glow effect and added new with , height and offset properties</li>
+	<li>⚡ Improved: Brush auto-close now detects proximity instead of forcing a straight line close from any distance. Default proximity is 40 pixel radius</li>
+	<li>⚡ Improved: Node tool improvements, node tool now can select multiple nodes, delete compound paths and drag and edit the main path</li>
+	<li>🛠️ fixed: Fixed raster effect tint funciton, tint now applies to black. Tint tries to maintain contrast so the multiplicance on full luminacne pixels is still neglegable, but some tint is still applied.</li>
+	<li>🛠️ fixed: fixed paste in place. was broken in  previous versions. control + shift + v to paste a component in to the same position as it's copied parent</li>
+	<li>🛠️ fixed: Grid now fixed to window space not scene space. Previous grid was makeshift visual grid offering grid functionality. the new grid enables grid spacing down to one pixel and never leaves your work space.</li>
+	<li>🛠️ fixed: Issue with the bottom left inside corner on tilesets</li>
+	<li>🛠️ fixed: Tileset pixel extrude was not loading from tileset save files</li>
+	<li>🛠️ fixed: Textures were not updating after color a change</li>
+	<li>🛠️ fixed: Invert gradient button was not triggereing</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+<p class="subTitle">October 15th 2026 <small>1.6.<i>59</i></small></p>
+<ul>
+	-➕ Added: New Major feature "Perspective distort mesh" - skew and deform Art object components with the new non-destructive deform tool. available on component properties or w hot key
+	-🚀 improved: Bounding box now bounds to selection or to scene. When no components are selected an the scene is resized the bounding will adjust to all components, when components are selected the bounding resize will adjust to components in the selection
+	-🚀 improved: Library window displays library for all users, although import is still not permited for non members, currently.
+	-➕ Added: New Icon and shape categories with extra icons. Use the add shape box to view more icons.
+	-🛠️ Fixed: fixed upload button in the welcome panel not triggering file explorer dialog when clicked.
+	-🛠️ Fixed: fixed an issue when fliping path based shapes and brush strokes, Brush width was returning 0 on flips.
+	-🛠️ Fixed: Node tool handles and points now scale with canvas zoom.
+</ul>
+
+
 <p class="subTitle">July 30th 2026 <small>1.6.<i>58</i></small></p>
 <ul>
 	
-	<li>➕ Added: Header effect. Brand new effect for UI panels - add a header to any side of your panel style it with fill, stroke and texture.</li>
-	<li>➕ Added: Added auto saving for backups and recovery, Gds editor will create a back-up and recovery file for you every 5 minutes.</li>
-	<li>🚀 improved: When adding new auto-generated-animations to components the Ui will open the edit dialog and add the first animation to the list cutting out additional steps</li>
-	<li>🚀 improved: Tidied and cleaned the UI effect  dialog making it easier to understand what effects are added and what effects do</li>
-	<li>🚀 improved: Tidied and cleaned the edge editor  dialog making it easier to understand how to shape edges</li>
-	<li>🛠️ Fixed: fixed an bug where swapping scene with animation preview mode on does not close properly</li>
-	<li>🛠️ Fixed: fixed an error when clearing your entire asset stash. </li>
-	<li>🛠️ Fixed: Fixed an issue importing components with auto-generated-animations crashing the scene when importied in guest mode.</li>
-	<li>🛠️ Fixed: Fixed an issue importing components with auto-generated-animations crashing the scene when importied in guest mode.</li>
-	<li>🛠️ Fixed: fixed an issue ordering strokes on panels. Stokes on panels are supposed to auto order depending on their thickness. There was an issue adding strokes.</li>
-	<li>🛠️ Fixed: fixed an issue with effects not pasting in when using the clipboard.</li>
+	-➕ Added: Header effect. Brand new effect for UI panels - add a header to any side of your panel style it with fill, stroke and texture.
+	-➕ Added: Added auto saving for backups and recovery, Gds editor will create a back-up and recovery file for you every 5 minutes.
+	-🚀 improved: When adding new auto-generated-animations to components the Ui will open the edit dialog and add the first animation to the list cutting out  additional steps
+	-🚀 improved: Tidied and cleaned the UI effect  dialog making it easier to understand what effects are added and what effects do
+	-🚀 improved: Tidied and cleaned the edge editor  dialog making it easier to understand how to shape edges
+	-🛠️ Fixed: fixed an bug where swapping scene with animation preview mode on does not close properly
+	-🛠️ Fixed: fixed an error when clearing your entire asset stash.
+	-🛠️ Fixed: Fixed an issue importing components with auto-generated-animations crashing the scene when imported in guest mode.
+	-🛠️ Fixed: Fixed an issue importing components with auto-generated-animations crashing the scene when imported in guest mode.
+	-🛠️ Fixed: fixed an issue ordering strokes on panels. Stokes on panels are supposed to auto order depending on their thickness. There was an issue adding strokes.
+	-🛠️ Fixed: fixed an issue with effects not pasting in when using the clipboard.
 </ul>
 
 
