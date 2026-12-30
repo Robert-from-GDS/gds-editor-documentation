@@ -1,5 +1,5 @@
 const GDS_page_locationRoot="https://robert-from-gds.github.io/gds-editor-documentation/";
-//const GDS_page_locationRoot="";
+const GDS_page_locationRoot="";
 const GDS_DOCS_contents={
     name:"mainNavBar",
     structure:[
@@ -61,6 +61,8 @@ const GDS_DOCS_contents={
 				 {type:"page" , name:"Scene settings", id:"scene-settings", htmlContentRef:GDS_page_locationRoot+"pages/scene-settings.html"},
 				 {type:"page" , name:"The scene list", id:"the-scene-list", htmlContentRef:GDS_page_locationRoot+"pages/the_scene_list.html"},
 				 {type:"page" , name:"Auto Saving", id:"auto-saving", htmlContentRef:GDS_page_locationRoot+"pages/auto-saving.html"},
+				 {type:"page" , name:"Grid", id:"grid", htmlContentRef:GDS_page_locationRoot+"pages/grid.html"},
+				 {type:"page" , name:"Guidelines", id:"guidelines", htmlContentRef:GDS_page_locationRoot+"pages/guidelines.html"},
 				]
 		},
 		{
@@ -76,6 +78,7 @@ const GDS_DOCS_contents={
 				 {type:"page" , name:"Simple text", id:"simple-text", htmlContentRef:GDS_page_locationRoot+"pages/text-component.html"},
 				 {type:"page" , name:"panels", id:"panel-based-components", htmlContentRef:GDS_page_locationRoot+"pages/panel-components.html"},
 				 {type:"page" , name:"Texture backgrounds", id:"texture-backgrounds", htmlContentRef:GDS_page_locationRoot+"pages/texture-backgrounds.html"},
+				 {type:"page" , name:"groups", id:"groups", htmlContentRef:GDS_page_locationRoot+"pages/groups.html"},
 		        ]
 		},
 		{
@@ -102,7 +105,23 @@ const GDS_DOCS_contents={
 				  {type:"page" , name:"Shape select tool", id:"SHAPESELECT", htmlContentRef:GDS_page_locationRoot+"pages/shape-select-tool.html"},
 				]
 		},
+		{
+		 type:"category",
+		 id:"FRAME_ANIMATION",
+		 name:"Frame by frame animation",
+		 contents:[
+				 {type:"page" , name:"Frame animation mode", id:"FRAME_ANIMATION", htmlContentRef:GDS_page_locationRoot+"pages/frame_animation.html"} //index page
+				]
+		},
 		
+		{
+		 type:"category",
+		 id:"Tile assist mode",
+		 name:"Tile assist mode",
+		 contents:[
+				 {type:"page" , name:"Tile assistant", id:"TILEASSIST", htmlContentRef:GDS_page_locationRoot+"pages/tile-assistant.html"} //index page
+				]
+		},
 		{
 		 type:"category",
 		 id:"SLICING",
